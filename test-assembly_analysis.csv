@@ -1,0 +1,13 @@
+Line Number,Original Text,Cleaned Text,Label,Operation,Operands,Statement Type,Directive,Category,Description,Warning,Error
+1,START 100,START 100,-,START,100,DIRECTIVE,START,Program Initialization,Marks the beginning of the assembly source program and optionally specifies the starting (origin) address.,-,-
+2,,,-,-,,BLANK,-,-,-,-,-
+3,VALUE EQU 50,VALUE EQU 50,VALUE,EQU,50,DIRECTIVE,EQU,Symbol Definition,Associates a symbol (label) with a constant value or expression. Used to build the symbol table.,-,-
+4,,,-,-,,BLANK,-,-,-,-,-
+5,"LOOP MOVER AREG, VALUE","LOOP MOVER AREG, VALUE",LOOP,MOVER,"AREG, VALUE",INSTRUCTION,-,-,-,-,-
+6,"     ADD AREG, ='5'","ADD AREG, ='5'",-,ADD,"AREG, ='5'",INSTRUCTION,-,-,-,-,-
+7,,,-,-,,BLANK,-,-,-,-,-
+8,ORIGIN 500,ORIGIN 500,-,ORIGIN,500,DIRECTIVE,ORIGIN,Location Counter Control,"Changes the current location counter value, i.e. the address from which the next statement is assembled.",-,-
+9,,,-,-,,BLANK,-,-,-,-,-
+10,LTORG,LTORG,-,LTORG,,DIRECTIVE,LTORG,Literal Pool Management,Flushes all currently pending literals into a literal pool placed at this point in the program.,-,-
+11,,,-,-,,BLANK,-,-,-,-,-
+12,END,END,-,END,,DIRECTIVE,END,Program Termination,Marks the end of the assembly source program.,-,-

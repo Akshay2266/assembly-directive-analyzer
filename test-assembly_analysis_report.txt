@@ -1,0 +1,95 @@
+==========================================================================
+ASSEMBLY DIRECTIVE ANALYZER
+System Software - Assembler Directive Analysis
+==========================================================================
+
+Source program : (pasted text)
+
+SUMMARY
+--------------------------------------------------------------------------
+Total Lines             : 12
+Blank Lines             : 5
+Comment Lines           : 0
+Instructions            : 2
+Data/Declaration Stmts  : 0
+Directives              : 5
+
+DIRECTIVE SUMMARY
+--------------------------------------------------------------------------
+  START   : 1
+  END     : 1
+  EQU     : 1
+  ORIGIN  : 1
+  LTORG   : 1
+
+DETAILED LINE ANALYSIS
+--------------------------------------------------------------------------
+ Line  Type       Label      Operation  Operands           Directive Category
+--------------------------------------------------------------------------
+    1  DIRECTIVE  -          START      100                START     Program Initialization
+    2  BLANK      -          -          -                  -         -
+    3  DIRECTIVE  VALUE      EQU        50                 EQU       Symbol Definition
+    4  BLANK      -          -          -                  -         -
+    5  INSTRUCTION LOOP       MOVER      AREG, VALUE        -         -
+    6  INSTRUCTION -          ADD        AREG, ='5'         -         -
+    7  BLANK      -          -          -                  -         -
+    8  DIRECTIVE  -          ORIGIN     500                ORIGIN    Location Counter Control
+    9  BLANK      -          -          -                  -         -
+   10  DIRECTIVE  -          LTORG      -                  LTORG     Literal Pool Management
+   11  BLANK      -          -          -                  -         -
+   12  DIRECTIVE  -          END        -                  END       Program Termination
+
+DIRECTIVE DETAILS
+--------------------------------------------------------------------------
+  Line 1: START
+    Category    : Program Initialization
+    Label       : -
+    Operand     : 100
+    Description : Marks the beginning of the assembly source program and optionally specifies the starting (origin) address.
+
+  Line 3: EQU
+    Category    : Symbol Definition
+    Label       : VALUE
+    Operand     : 50
+    Description : Associates a symbol (label) with a constant value or expression. Used to build the symbol table.
+
+  Line 8: ORIGIN
+    Category    : Location Counter Control
+    Label       : -
+    Operand     : 500
+    Description : Changes the current location counter value, i.e. the address from which the next statement is assembled.
+
+  Line 10: LTORG
+    Category    : Literal Pool Management
+    Label       : -
+    Operand     : -
+    Description : Flushes all currently pending literals into a literal pool placed at this point in the program.
+
+  Line 12: END
+    Category    : Program Termination
+    Label       : -
+    Operand     : -
+    Description : Marks the end of the assembly source program.
+
+SYMBOL TABLE
+--------------------------------------------------------------------------
+  Symbol       Value         Line  Definition
+  VALUE        50               3  EQU
+
+LITERAL TABLE
+--------------------------------------------------------------------------
+  Literal       Line  Pool  Status
+  ='5'             6     1  ASSIGNED
+
+LITERAL POOLS
+--------------------------------------------------------------------------
+  Pool #1 (LTORG at line 10)
+    ='5'
+
+WARNINGS
+--------------------------------------------------------------------------
+  No warnings.
+
+==========================================================================
+End of report
+==========================================================================
